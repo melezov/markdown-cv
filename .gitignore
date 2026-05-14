@@ -3,3 +3,6 @@
 
 *.cv
 *.pdf
+
+!Sample-CV.md
+!Sample-CV.pdf
